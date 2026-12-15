@@ -1,0 +1,5 @@
+LIVRO DA FAMILIA ANDRADE RIBEIRO (exemplo com familia ficticia)
+
+Jeito recomendado: suba so o index.html "tudo em um" (as fotos ja vao dentro dele).
+Este pacote e a alternativa com os arquivos soltos: suba TODOS juntos, na mesma pasta, sem pastas.
+No GitHub: Add file > Upload files > selecione tudo > Commit changes.
